@@ -3,7 +3,7 @@ pipeline{
   environment{
     REGISTRY="localhost:5000"
     IMAGE_NAME="student-demo-app"
-    PATH="C:\\Users\\Ronitha\\AppData\\Local\\Programs\\Python\\Python313;C:\\Users\\Ronitha\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker;${env.PATH}"
+    PATH="C:\\Users\\Ronitha\\AppData\\Local\\Programs\\Python\\Python313;C:\\Users\\Ronitha\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin;${env.PATH}"
   }
   stages{
     stage('checkout'){
